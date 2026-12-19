@@ -21,7 +21,8 @@
               "Civil3D/Subassemblies/Urban-Section",
               "Civil3D/Subassemblies/Urban-Link",
               "Civil3D/Subassemblies/Daylight",
-              "Civil3D/Subassemblies/Varying-Slope-Daylight"
+              "Civil3D/Subassemblies/Varying-Slope-Daylight",
+              "test-round-trip"
             ]
           }
         ]
